@@ -1,29 +1,5 @@
 [
  {
-  "id": "push-up",
-  "name": "Push-up",
-  "group": "chest",
-  "equipment": "none",
-  "level": "beginner",
-  "view": "side",
-  "primaryMuscles": [
-   "chest",
-   "triceps"
-  ],
-  "secondaryMuscles": [
-   "shoulders",
-   "abs"
-  ],
-  "steps": [
-   "Start in a straight line with your hands under your shoulders.",
-   "Lower your chest almost to the floor.",
-   "Push up and keep your body straight."
-  ],
-  "seconds": 2.5,
-  "startFrame": 0,
-  "peakFrame": 44
- },
- {
   "id": "bodyweight-squat",
   "name": "Bodyweight squat",
   "group": "legs",
@@ -45,30 +21,229 @@
   ],
   "seconds": 2.5,
   "startFrame": 0,
-  "peakFrame": 44
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Bodyweight_Squat"
+   ]
+  }
  },
  {
-  "id": "plank",
-  "name": "Plank",
-  "group": "core",
-  "equipment": "none",
+  "id": "barbell-back-squat",
+  "name": "Barbell back squat",
+  "group": "legs",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "lower back"
+  ],
+  "steps": [
+   "Rest the bar on your upper back and stand tall.",
+   "Bend hips and knees together and go down with a flat back.",
+   "Drive up until hips and knees are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0043"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Squat",
+    "Barbell_Full_Squat"
+   ]
+  }
+ },
+ {
+  "id": "front-squat",
+  "name": "Front squat",
+  "group": "legs",
+  "equipment": "barbell",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "abs"
+  ],
+  "steps": [
+   "Hold the bar on the front of your shoulders with high elbows.",
+   "Squat down and keep your chest up.",
+   "Stand up without letting the elbows drop."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0042"
+   ],
+   "freeExerciseDb": [
+    "Front_Barbell_Squat"
+   ]
+  }
+ },
+ {
+  "id": "goblet-squat",
+  "name": "Goblet squat",
+  "group": "legs",
+  "equipment": "dumbbell",
   "level": "beginner",
   "view": "side",
   "primaryMuscles": [
-   "abs"
+   "quads",
+   "glutes"
   ],
   "secondaryMuscles": [
-   "shoulders",
+   "abs"
+  ],
+  "steps": [
+   "Hold one dumbbell upright against your chest.",
+   "Squat down between your knees and keep your back flat.",
+   "Push the floor away and stand up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1760"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "sumo-squat",
+  "name": "Sumo squat",
+  "group": "legs",
+  "equipment": "kettlebell",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "adductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "quads"
+  ],
+  "steps": [
+   "Take a wide stance and turn your toes out.",
+   "Lower straight down and let your knees follow your toes.",
+   "Squeeze your glutes to stand up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "jump-squat",
+  "name": "Jump squat",
+  "group": "legs",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Sink into a squat and swing your arms back.",
+   "Jump as high as you can.",
+   "Land softly and go straight into the next squat."
+  ],
+  "seconds": 1.04,
+  "startFrame": 0,
+  "peakFrame": 17,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0514"
+   ],
+   "freeExerciseDb": [
+    "Freehand_Jump_Squat"
+   ]
+  }
+ },
+ {
+  "id": "wall-sit",
+  "name": "Wall sit",
+  "group": "legs",
+  "equipment": "wall",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
    "glutes"
   ],
   "steps": [
-   "Rest on your forearms with your elbows under your shoulders.",
-   "Lift your hips until your body is straight.",
-   "Hold and keep breathing."
+   "Lean your back flat against a wall.",
+   "Slide down until your knees make a right angle.",
+   "Hold the position and keep breathing."
   ],
-  "seconds": 3.9,
+  "seconds": 4.1,
   "startFrame": 0,
-  "peakFrame": 36
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": "Bulgarian split squat",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Put the top of your back foot on a bench.",
+   "Lower your hips until the front thigh is level.",
+   "Push through the front foot to come up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0410"
+   ],
+   "freeExerciseDb": [
+    "Split_Squat_with_Dumbbells"
+   ]
+  }
  },
  {
   "id": "forward-lunge",
@@ -91,7 +266,192 @@
   ],
   "seconds": 2.8,
   "startFrame": 0,
-  "peakFrame": 46
+  "peakFrame": 46,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "3470"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "reverse-lunge",
+  "name": "Reverse lunge",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Stand tall with a dumbbell in each hand.",
+   "Step back and lower until both knees are bent at right angles.",
+   "Drive through the front heel to stand up."
+  ],
+  "seconds": 2.8,
+  "startFrame": 0,
+  "peakFrame": 46,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0381"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Rear_Lunge"
+   ]
+  }
+ },
+ {
+  "id": "split-squat",
+  "name": "Split squat",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "steps": [
+   "Stand in a long split stance.",
+   "Lower the back knee straight down, almost to the floor.",
+   "Press up without moving your feet."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2368"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "side-lunge",
+  "name": "Side lunge",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "adductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "quads"
+  ],
+  "steps": [
+   "Stand with your feet wide apart.",
+   "Sit back over one leg and keep the other leg straight.",
+   "Push back to the middle and change sides."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "step-up",
+  "name": "Step-up",
+  "group": "legs",
+  "equipment": "box",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Put one whole foot on the box.",
+   "Lean slightly forward and stand up on that leg.",
+   "Lower the other foot back to the floor with control."
+  ],
+  "seconds": 2.9,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "calf-raise",
+  "name": "Calf raise",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand tall with a dumbbell in each hand.",
+   "Rise onto your toes as high as you can.",
+   "Pause, then lower your heels slowly."
+  ],
+  "seconds": 2.35,
+  "startFrame": 0,
+  "peakFrame": 35,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0417"
+   ],
+   "freeExerciseDb": [
+    "Standing_Dumbbell_Calf_Raise"
+   ]
+  }
+ },
+ {
+  "id": "pistol-squat",
+  "name": "Pistol squat",
+  "group": "legs",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "abs"
+  ],
+  "steps": [
+   "Stand on one leg and hold the other leg in front.",
+   "Sit down on one leg as low as you can control.",
+   "Push up through the whole foot."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1759"
+   ],
+   "freeExerciseDb": []
+  }
  },
  {
   "id": "glute-bridge",
@@ -113,210 +473,188 @@
   ],
   "seconds": 2.8,
   "startFrame": 0,
-  "peakFrame": 42
+  "peakFrame": 42,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "3013"
+   ],
+   "freeExerciseDb": [
+    "Butt_Lift_Bridge"
+   ]
+  }
  },
  {
-  "id": "jumping-jack",
-  "name": "Jumping jack",
-  "group": "cardio",
+  "id": "single-leg-glute-bridge",
+  "name": "Single-leg glute bridge",
+  "group": "legs",
   "equipment": "none",
-  "level": "beginner",
-  "view": "front",
-  "primaryMuscles": [
-   "calves",
-   "shoulders"
-  ],
-  "secondaryMuscles": [
-   "adductors"
-  ],
-  "steps": [
-   "Stand with your feet together and your arms down.",
-   "Jump your feet apart and swing your arms up.",
-   "Jump back to the start."
-  ],
-  "seconds": 0.9,
-  "startFrame": 0,
-  "peakFrame": 14
- },
- {
-  "id": "crunch",
-  "name": "Crunch",
-  "group": "core",
-  "equipment": "none",
-  "level": "beginner",
+  "level": "intermediate",
   "view": "side",
   "primaryMuscles": [
-   "abs"
-  ],
-  "secondaryMuscles": [],
-  "steps": [
-   "Lie on your back with your knees bent and your hands behind your head.",
-   "Curl your shoulders off the floor.",
-   "Lower them slowly without pulling on your neck."
-  ],
-  "seconds": 2.5,
-  "startFrame": 0,
-  "peakFrame": 44
- },
- {
-  "id": "mountain-climber",
-  "name": "Mountain climber",
-  "group": "cardio",
-  "equipment": "none",
-  "level": "beginner",
-  "view": "side",
-  "primaryMuscles": [
-   "abs"
-  ],
-  "secondaryMuscles": [
-   "hip flexors",
-   "shoulders"
-  ],
-  "steps": [
-   "Start in a push-up position.",
-   "Bring one knee towards your chest.",
-   "Switch legs quickly, as if you were running."
-  ],
-  "seconds": 0.86,
-  "startFrame": 0,
-  "peakFrame": 14
- },
- {
-  "id": "burpee",
-  "name": "Burpee",
-  "group": "cardio",
-  "equipment": "none",
-  "level": "advanced",
-  "view": "side",
-  "primaryMuscles": [
-   "quads",
-   "chest"
-  ],
-  "secondaryMuscles": [
-   "abs",
-   "shoulders"
-  ],
-  "steps": [
-   "Squat down and put your hands on the floor.",
-   "Jump your feet back into a push-up position, then forward again.",
-   "Stand up and jump with your arms over your head."
-  ],
-  "seconds": 2.56,
-  "startFrame": 0,
-  "peakFrame": 62
- },
- {
-  "id": "running",
-  "name": "Running",
-  "group": "cardio",
-  "equipment": "none",
-  "level": "beginner",
-  "view": "side",
-  "primaryMuscles": [
-   "quads",
-   "hamstrings"
-  ],
-  "secondaryMuscles": [
-   "calves",
    "glutes"
   ],
-  "steps": [
-   "Run with a slight forward lean.",
-   "Let your foot land under your body.",
-   "Swing your arms from the shoulders."
-  ],
-  "seconds": 0.72,
-  "startFrame": 0,
-  "peakFrame": 18
- },
- {
-  "id": "dumbbell-curl",
-  "name": "Dumbbell curl",
-  "group": "arms",
-  "equipment": "dumbbells",
-  "level": "beginner",
-  "view": "side",
-  "primaryMuscles": [
-   "biceps"
-  ],
   "secondaryMuscles": [
-   "forearms"
+   "hamstrings",
+   "abs"
   ],
   "steps": [
-   "Stand tall with your palms facing forward.",
-   "Bend your elbows and lift the dumbbells to your shoulders.",
-   "Lower them slowly."
+   "Lie on your back with one foot down and the other leg straight.",
+   "Push your hips up with the working leg.",
+   "Lower with control and keep your hips level."
   ],
-  "seconds": 2.5,
+  "seconds": 2.7,
   "startFrame": 0,
-  "peakFrame": 44
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3645"
+   ],
+   "freeExerciseDb": [
+    "Single_Leg_Glute_Bridge"
+   ]
+  }
  },
  {
-  "id": "lateral-raise",
-  "name": "Lateral raise",
-  "group": "shoulders",
-  "equipment": "dumbbells",
-  "level": "beginner",
-  "view": "front",
-  "primaryMuscles": [
-   "shoulders"
-  ],
-  "secondaryMuscles": [
-   "traps"
-  ],
-  "steps": [
-   "Stand with a dumbbell at each side.",
-   "Lift your arms out to shoulder height.",
-   "Lower them slowly."
-  ],
-  "seconds": 2.5,
-  "startFrame": 0,
-  "peakFrame": 44
- },
- {
-  "id": "dumbbell-shoulder-press",
-  "name": "Dumbbell shoulder press",
-  "group": "shoulders",
-  "equipment": "dumbbells",
-  "level": "beginner",
-  "view": "front",
-  "primaryMuscles": [
-   "shoulders"
-  ],
-  "secondaryMuscles": [
-   "triceps"
-  ],
-  "steps": [
-   "Hold the dumbbells next to your shoulders.",
-   "Press them up until your arms are straight.",
-   "Lower them slowly."
-  ],
-  "seconds": 2.5,
-  "startFrame": 0,
-  "peakFrame": 44
- },
- {
-  "id": "bent-over-barbell-row",
-  "name": "Bent-over barbell row",
-  "group": "back",
+  "id": "hip-thrust",
+  "name": "Hip thrust",
+  "group": "legs",
   "equipment": "barbell",
   "level": "intermediate",
   "view": "side",
   "primaryMuscles": [
-   "back"
+   "glutes"
   ],
   "secondaryMuscles": [
-   "biceps",
-   "lower back"
+   "hamstrings",
+   "quads"
   ],
   "steps": [
-   "Lean forward with a flat back and let the bar hang.",
-   "Pull it to your belly.",
-   "Lower it until your arms are straight."
+   "Rest your upper back on a bench with the bar over your hips.",
+   "Drive your hips up until your body is level.",
+   "Hold for a moment and lower slowly."
+  ],
+  "seconds": 2.7,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3562"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Hip_Thrust"
+   ]
+  }
+ },
+ {
+  "id": "donkey-kick",
+  "name": "Donkey kick",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Start on your hands and knees.",
+   "Push one heel up towards the ceiling with a bent knee.",
+   "Lower the knee without arching your back."
   ],
   "seconds": 2.5,
   "startFrame": 0,
-  "peakFrame": 44
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Glute_Kickback"
+   ]
+  }
+ },
+ {
+  "id": "side-lying-leg-raise",
+  "name": "Side-lying leg raise",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Lie on your side with your legs straight.",
+   "Lift the top leg without rolling back.",
+   "Lower it slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "standing-hip-extension",
+  "name": "Standing hip extension",
+  "group": "legs",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Hold the back of a chair and stand tall.",
+   "Move one straight leg behind you.",
+   "Bring it back slowly and keep your back still."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "standing-side-leg-raise",
+  "name": "Standing side leg raise",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand tall with your hands on your hips.",
+   "Lift one straight leg out to the side.",
+   "Lower it slowly and keep your hips level."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0710"
+   ],
+   "freeExerciseDb": []
+  }
  },
  {
   "id": "deadlift",
@@ -341,7 +679,358 @@
   ],
   "seconds": 3,
   "startFrame": 0,
-  "peakFrame": 48
+  "peakFrame": 48,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0032"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Deadlift"
+   ]
+  }
+ },
+ {
+  "id": "romanian-deadlift",
+  "name": "Romanian deadlift",
+  "group": "legs",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Hold the bar in front of your thighs.",
+   "Push your hips back and slide the bar down your legs.",
+   "Stop when you feel a stretch, then stand up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0085"
+   ],
+   "freeExerciseDb": [
+    "Romanian_Deadlift"
+   ]
+  }
+ },
+ {
+  "id": "single-leg-romanian-deadlift",
+  "name": "Single-leg Romanian deadlift",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Stand on one leg with soft knees.",
+   "Tip forward while the other leg moves back in line with your body.",
+   "Return to standing with control."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1757"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "good-morning",
+  "name": "Good morning",
+  "group": "legs",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings",
+   "lower back"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "steps": [
+   "Rest the bar on your upper back.",
+   "Push your hips back and lean forward with a flat back.",
+   "Bring your hips forward to stand tall."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0044"
+   ],
+   "freeExerciseDb": [
+    "Good_Morning"
+   ]
+  }
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Kettlebell swing",
+  "group": "legs",
+  "equipment": "kettlebell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower back",
+   "shoulders"
+  ],
+  "steps": [
+   "Hinge at the hips and swing the bell back between your legs.",
+   "Snap your hips forward so the bell floats to chest height.",
+   "Let it fall back into the next swing."
+  ],
+  "seconds": 1.43,
+  "startFrame": 0,
+  "peakFrame": 22,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0549"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "leg-extension",
+  "name": "Leg extension",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit with your back against the pad.",
+   "Straighten your knees until your legs are level.",
+   "Lower slowly, without letting the weight drop."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0585"
+   ],
+   "freeExerciseDb": [
+    "Leg_Extensions"
+   ]
+  }
+ },
+ {
+  "id": "lying-leg-curl",
+  "name": "Lying leg curl",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Lie face down with the pad above your heels.",
+   "Bend your knees and pull the pad towards you.",
+   "Straighten your legs slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0586"
+   ],
+   "freeExerciseDb": [
+    "Lying_Leg_Curls"
+   ]
+  }
+ },
+ {
+  "id": "push-up",
+  "name": "Push-up",
+  "group": "chest",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "abs"
+  ],
+  "steps": [
+   "Start in a straight line with your hands under your shoulders.",
+   "Lower your chest almost to the floor.",
+   "Push up and keep your body straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0662"
+   ],
+   "freeExerciseDb": [
+    "Pushups"
+   ]
+  }
+ },
+ {
+  "id": "knee-push-up",
+  "name": "Knee push-up",
+  "group": "chest",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Start on your knees with your hands under your shoulders.",
+   "Lower your chest and keep your hips in line.",
+   "Push the floor away."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3211"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "incline-push-up",
+  "name": "Incline push-up",
+  "group": "chest",
+  "equipment": "bench",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Put your hands on the edge of a bench.",
+   "Lower your chest towards the bench in a straight line.",
+   "Push back up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0493"
+   ],
+   "freeExerciseDb": [
+    "Incline_Push-Up"
+   ]
+  }
+ },
+ {
+  "id": "decline-push-up",
+  "name": "Decline push-up",
+  "group": "chest",
+  "equipment": "bench",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Put your feet on a bench and your hands on the floor.",
+   "Lower your chest with a straight body.",
+   "Push up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0279"
+   ],
+   "freeExerciseDb": [
+    "Decline_Push-Up"
+   ]
+  }
+ },
+ {
+  "id": "wall-push-up",
+  "name": "Wall push-up",
+  "group": "chest",
+  "equipment": "wall",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Stand an arm's length from a wall with your hands on it.",
+   "Bend your elbows and bring your chest to the wall.",
+   "Push back until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0659"
+   ],
+   "freeExerciseDb": []
+  }
  },
  {
   "id": "barbell-bench-press",
@@ -364,7 +1053,594 @@
   ],
   "seconds": 2.5,
   "startFrame": 0,
-  "peakFrame": 44
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0025"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Bench_Press_-_Medium_Grip"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "name": "Dumbbell bench press",
+  "group": "chest",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on the bench with a dumbbell in each hand.",
+   "Lower them to the sides of your chest.",
+   "Press them up over your shoulders."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0289"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Bench_Press"
+   ]
+  }
+ },
+ {
+  "id": "incline-dumbbell-press",
+  "name": "Incline dumbbell press",
+  "group": "chest",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Sit back on a bench set to about 45 degrees.",
+   "Lower the dumbbells to the top of your chest.",
+   "Press them up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0314"
+   ],
+   "freeExerciseDb": [
+    "Incline_Dumbbell_Press"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-floor-press",
+  "name": "Dumbbell floor press",
+  "group": "chest",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on the floor with your knees bent.",
+   "Lower the dumbbells until your upper arms touch the floor.",
+   "Press them up again."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Dumbbell_Floor_Press"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-pullover",
+  "name": "Dumbbell pullover",
+  "group": "chest",
+  "equipment": "dumbbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "back"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Lie on a bench and hold one dumbbell over your chest.",
+   "Lower it behind your head with nearly straight arms.",
+   "Pull it back over your chest."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0375"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "cable-crossover",
+  "name": "Cable crossover",
+  "group": "chest",
+  "equipment": "cable",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Stand between two cables with a handle in each hand.",
+   "Bring your hands together in front of you in a wide arc.",
+   "Open your arms slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1269"
+   ],
+   "freeExerciseDb": [
+    "Cable_Crossover"
+   ]
+  }
+ },
+ {
+  "id": "dip",
+  "name": "Dip",
+  "group": "chest",
+  "equipment": "bars",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Support yourself on two bars with straight arms.",
+   "Bend your elbows and lower your body.",
+   "Push up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0251"
+   ],
+   "freeExerciseDb": [
+    "Dips_-_Chest_Version",
+    "Parallel_Bar_Dip"
+   ]
+  }
+ },
+ {
+  "id": "bench-dip",
+  "name": "Bench dip",
+  "group": "arms",
+  "equipment": "bench",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "shoulders"
+  ],
+  "steps": [
+   "Hold the edge of a bench behind you and move your hips off it.",
+   "Bend your elbows and lower your hips.",
+   "Push up with your arms."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0129"
+   ],
+   "freeExerciseDb": [
+    "Bench_Dips"
+   ]
+  }
+ },
+ {
+  "id": "barbell-overhead-press",
+  "name": "Barbell overhead press",
+  "group": "shoulders",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "traps"
+  ],
+  "steps": [
+   "Hold the bar at your shoulders.",
+   "Press it straight up over your head.",
+   "Lower it back to your shoulders with control."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1457"
+   ],
+   "freeExerciseDb": [
+    "Standing_Military_Press"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-shoulder-press",
+  "name": "Dumbbell shoulder press",
+  "group": "shoulders",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Hold the dumbbells next to your shoulders.",
+   "Press them up until your arms are straight.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0426"
+   ],
+   "freeExerciseDb": [
+    "Standing_Dumbbell_Press"
+   ]
+  }
+ },
+ {
+  "id": "lateral-raise",
+  "name": "Lateral raise",
+  "group": "shoulders",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "steps": [
+   "Stand with a dumbbell at each side.",
+   "Lift your arms out to shoulder height.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0334"
+   ],
+   "freeExerciseDb": [
+    "Side_Lateral_Raise"
+   ]
+  }
+ },
+ {
+  "id": "front-raise",
+  "name": "Front raise",
+  "group": "shoulders",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "chest"
+  ],
+  "steps": [
+   "Hold the dumbbells in front of your thighs.",
+   "Raise your arms to shoulder height.",
+   "Lower them without swinging."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0310"
+   ],
+   "freeExerciseDb": [
+    "Front_Two-Dumbbell_Raise"
+   ]
+  }
+ },
+ {
+  "id": "upright-row",
+  "name": "Upright row",
+  "group": "shoulders",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Hold the bar in front of your thighs.",
+   "Pull it up along your body and lead with your elbows.",
+   "Lower it slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0120"
+   ],
+   "freeExerciseDb": [
+    "Upright_Barbell_Row"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-shrug",
+  "name": "Dumbbell shrug",
+  "group": "shoulders",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "traps"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand tall with a dumbbell in each hand.",
+   "Lift your shoulders towards your ears.",
+   "Hold for a moment and lower them."
+  ],
+  "seconds": 2.2,
+  "startFrame": 0,
+  "peakFrame": 33,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0406"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Shrug"
+   ]
+  }
+ },
+ {
+  "id": "pike-push-up",
+  "name": "Pike push-up",
+  "group": "shoulders",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "chest"
+  ],
+  "steps": [
+   "Start with your hips high and your arms straight.",
+   "Bend your elbows and lower your head towards the floor.",
+   "Push back up to the start."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "arm-circles",
+  "name": "Arm circles",
+  "group": "shoulders",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand tall with straight arms.",
+   "Draw big circles with your hands.",
+   "Change direction halfway."
+  ],
+  "seconds": 2.1,
+  "startFrame": 0,
+  "peakFrame": 32,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Arm_Circles"
+   ]
+  }
+ },
+ {
+  "id": "triceps-pushdown",
+  "name": "Triceps pushdown",
+  "group": "arms",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand at the cable with your elbows at your sides.",
+   "Push the handle down until your arms are straight.",
+   "Let it come up slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0201",
+    "0241"
+   ],
+   "freeExerciseDb": [
+    "Triceps_Pushdown"
+   ]
+  }
+ },
+ {
+  "id": "overhead-triceps-extension",
+  "name": "Overhead triceps extension",
+  "group": "arms",
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Hold one dumbbell over your head with both hands.",
+   "Bend your elbows and lower it behind your head.",
+   "Straighten your arms."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Standing_Dumbbell_Triceps_Extension"
+   ]
+  }
+ },
+ {
+  "id": "skull-crusher",
+  "name": "Skull crusher",
+  "group": "arms",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Lie on a bench and hold the bar over your shoulders.",
+   "Bend only your elbows and lower the bar towards your forehead.",
+   "Straighten your arms."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0060"
+   ],
+   "freeExerciseDb": [
+    "EZ-Bar_Skullcrusher"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-kickback",
+  "name": "Dumbbell kickback",
+  "group": "arms",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Lean forward with a flat back and your upper arms along your body.",
+   "Straighten your elbows and push the weights back.",
+   "Bend them again slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0333"
+   ],
+   "freeExerciseDb": [
+    "Tricep_Dumbbell_Kickback"
+   ]
+  }
  },
  {
   "id": "pull-up",
@@ -387,7 +1663,1446 @@
   ],
   "seconds": 2.5,
   "startFrame": 0,
-  "peakFrame": 44
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0652"
+   ],
+   "freeExerciseDb": [
+    "Pullups"
+   ]
+  }
+ },
+ {
+  "id": "chin-up",
+  "name": "Chin-up",
+  "group": "back",
+  "equipment": "bar",
+  "level": "advanced",
+  "view": "front",
+  "primaryMuscles": [
+   "back",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Hang from the bar with your palms facing you.",
+   "Pull your chest towards the bar.",
+   "Lower yourself slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1326"
+   ],
+   "freeExerciseDb": [
+    "Chin-Up"
+   ]
+  }
+ },
+ {
+  "id": "lat-pulldown",
+  "name": "Lat pulldown",
+  "group": "back",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "back",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Sit down and hold the bar wider than your shoulders.",
+   "Pull it to the top of your chest.",
+   "Let it rise slowly until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0198",
+    "0197",
+    "0150"
+   ],
+   "freeExerciseDb": [
+    "Wide-Grip_Lat_Pulldown"
+   ]
+  }
+ },
+ {
+  "id": "seated-cable-row",
+  "name": "Seated cable row",
+  "group": "back",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Sit tall with your knees slightly bent.",
+   "Pull the handle to your belly and squeeze your shoulder blades.",
+   "Reach forward again with control."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0861"
+   ],
+   "freeExerciseDb": [
+    "Seated_Cable_Rows"
+   ]
+  }
+ },
+ {
+  "id": "bent-over-barbell-row",
+  "name": "Bent-over barbell row",
+  "group": "back",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lower back"
+  ],
+  "steps": [
+   "Lean forward with a flat back and let the bar hang.",
+   "Pull it to your belly.",
+   "Lower it until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0027"
+   ],
+   "freeExerciseDb": [
+    "Bent_Over_Barbell_Row"
+   ]
+  }
+ },
+ {
+  "id": "one-arm-dumbbell-row",
+  "name": "One-arm dumbbell row",
+  "group": "back",
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Put one knee and one hand on a bench.",
+   "Pull the dumbbell towards your hip.",
+   "Lower it until your arm is straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "One-Arm_Dumbbell_Row"
+   ]
+  }
+ },
+ {
+  "id": "inverted-row",
+  "name": "Inverted row",
+  "group": "back",
+  "equipment": "bar",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "abs"
+  ],
+  "steps": [
+   "Hang under a low bar with your body straight.",
+   "Pull your chest to the bar.",
+   "Lower yourself slowly and keep your hips up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0499"
+   ],
+   "freeExerciseDb": [
+    "Inverted_Row"
+   ]
+  }
+ },
+ {
+  "id": "face-pull",
+  "name": "Face pull",
+  "group": "back",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Set the cable at head height.",
+   "Pull the rope towards your face with high elbows.",
+   "Straighten your arms slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Face_Pull"
+   ]
+  }
+ },
+ {
+  "id": "band-pull-apart",
+  "name": "Band pull-apart",
+  "group": "back",
+  "equipment": "band",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders",
+   "back"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "steps": [
+   "Hold a band in front of you with straight arms.",
+   "Pull it apart until it touches your chest.",
+   "Return slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Band_Pull_Apart"
+   ]
+  }
+ },
+ {
+  "id": "straight-arm-pulldown",
+  "name": "Straight-arm pulldown",
+  "group": "back",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Lean forward slightly and hold the bar with straight arms.",
+   "Push it down to your thighs in an arc.",
+   "Let it rise slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0238"
+   ],
+   "freeExerciseDb": [
+    "Straight-Arm_Pulldown"
+   ]
+  }
+ },
+ {
+  "id": "superman",
+  "name": "Superman",
+  "group": "back",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "lower back",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Lie face down with your arms in front of you.",
+   "Lift arms, chest and legs off the floor.",
+   "Hold for a moment and lower slowly."
+  ],
+  "seconds": 2.9,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Superman"
+   ]
+  }
+ },
+ {
+  "id": "renegade-row",
+  "name": "Renegade row",
+  "group": "back",
+  "equipment": "dumbbells",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "back",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Start in a push-up position with your hands on two dumbbells.",
+   "Pull one dumbbell to your hip and keep your hips level.",
+   "Put it down and change arms."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dumbbell-curl",
+  "name": "Dumbbell curl",
+  "group": "arms",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Stand tall with your palms facing forward.",
+   "Bend your elbows and lift the dumbbells to your shoulders.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0294"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Bicep_Curl"
+   ]
+  }
+ },
+ {
+  "id": "hammer-curl",
+  "name": "Hammer curl",
+  "group": "arms",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps",
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand tall with your palms facing each other.",
+   "Lift the dumbbells without turning your hands.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0313"
+   ],
+   "freeExerciseDb": [
+    "Hammer_Curls"
+   ]
+  }
+ },
+ {
+  "id": "barbell-curl",
+  "name": "Barbell curl",
+  "group": "arms",
+  "equipment": "barbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Hold the bar with your palms facing forward.",
+   "Curl it up and keep your elbows at your sides.",
+   "Lower it until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0031"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Curl"
+   ]
+  }
+ },
+ {
+  "id": "reverse-curl",
+  "name": "Reverse curl",
+  "group": "arms",
+  "equipment": "barbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Hold the bar with your palms facing you.",
+   "Curl it up without moving your elbows.",
+   "Lower it slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0080"
+   ],
+   "freeExerciseDb": [
+    "Reverse_Barbell_Curl"
+   ]
+  }
+ },
+ {
+  "id": "concentration-curl",
+  "name": "Concentration curl",
+  "group": "arms",
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit down and rest your elbow against the inside of your thigh.",
+   "Curl the dumbbell to your shoulder.",
+   "Lower it all the way."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0297"
+   ],
+   "freeExerciseDb": [
+    "Concentration_Curls"
+   ]
+  }
+ },
+ {
+  "id": "preacher-curl",
+  "name": "Preacher curl",
+  "group": "arms",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Rest your upper arms on the pad.",
+   "Curl the bar towards your shoulders.",
+   "Lower it until your arms are almost straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0070"
+   ],
+   "freeExerciseDb": [
+    "Preacher_Curl"
+   ]
+  }
+ },
+ {
+  "id": "cable-curl",
+  "name": "Cable curl",
+  "group": "arms",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Stand in front of a low cable.",
+   "Curl the bar up and keep your elbows still.",
+   "Let it down slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0868"
+   ],
+   "freeExerciseDb": [
+    "Standing_Biceps_Cable_Curl"
+   ]
+  }
+ },
+ {
+  "id": "crunch",
+  "name": "Crunch",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Lie on your back with your knees bent and your hands behind your head.",
+   "Curl your shoulders off the floor.",
+   "Lower them slowly without pulling on your neck."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0274"
+   ],
+   "freeExerciseDb": [
+    "Crunches"
+   ]
+  }
+ },
+ {
+  "id": "sit-up",
+  "name": "Sit-up",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your knees bent and your arms crossed.",
+   "Sit up until your chest is near your knees.",
+   "Roll back down slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0735"
+   ],
+   "freeExerciseDb": [
+    "Sit-Up"
+   ]
+  }
+ },
+ {
+  "id": "reverse-crunch",
+  "name": "Reverse crunch",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your knees over your hips.",
+   "Curl your hips off the floor and bring your knees to your chest.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0872"
+   ],
+   "freeExerciseDb": [
+    "Reverse_Crunch"
+   ]
+  }
+ },
+ {
+  "id": "lying-leg-raise",
+  "name": "Lying leg raise",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your legs straight.",
+   "Raise your legs until they point up.",
+   "Lower them without arching your back."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "flutter-kicks",
+  "name": "Flutter kicks",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back and lift both legs a little.",
+   "Kick them up and down in small, quick moves.",
+   "Keep your lower back on the floor."
+  ],
+  "seconds": 0.68,
+  "startFrame": 0,
+  "peakFrame": 10,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0459"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your arms up and your knees over your hips.",
+   "Stretch out one arm and the opposite leg.",
+   "Come back and change sides."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 89,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0276"
+   ],
+   "freeExerciseDb": [
+    "Dead_Bug"
+   ]
+  }
+ },
+ {
+  "id": "bicycle-crunch",
+  "name": "Bicycle crunch",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your hands behind your head.",
+   "Bring one knee in while the other leg stretches out.",
+   "Turn your chest towards the bent knee and change sides."
+  ],
+  "seconds": 1.36,
+  "startFrame": 0,
+  "peakFrame": 23,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0003"
+   ],
+   "freeExerciseDb": [
+    "Air_Bike"
+   ]
+  }
+ },
+ {
+  "id": "v-up",
+  "name": "V-up",
+  "group": "core",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie flat with your arms over your head.",
+   "Lift arms and legs together and reach for your feet.",
+   "Lower both slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0507"
+   ],
+   "freeExerciseDb": [
+    "Jackknife_Sit-Up"
+   ]
+  }
+ },
+ {
+  "id": "hollow-hold",
+  "name": "Hollow hold",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your arms over your head.",
+   "Lift shoulders, arms and legs a little.",
+   "Press your lower back down and hold."
+  ],
+  "seconds": 3.7,
+  "startFrame": 0,
+  "peakFrame": 36,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "plank",
+  "name": "Plank",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "glutes"
+  ],
+  "steps": [
+   "Rest on your forearms with your elbows under your shoulders.",
+   "Lift your hips until your body is straight.",
+   "Hold and keep breathing."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 36,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Plank"
+   ]
+  }
+ },
+ {
+  "id": "side-plank",
+  "name": "Side plank",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "glutes"
+  ],
+  "steps": [
+   "Lie on your side and rest on one forearm.",
+   "Lift your hips until your body is straight.",
+   "Hold, then change sides."
+  ],
+  "seconds": 3.7,
+  "startFrame": 0,
+  "peakFrame": 36,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0705"
+   ],
+   "freeExerciseDb": [
+    "Side_Bridge"
+   ]
+  }
+ },
+ {
+  "id": "plank-shoulder-taps",
+  "name": "Plank shoulder taps",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Start in a push-up position.",
+   "Touch one shoulder with the opposite hand.",
+   "Change hands and keep your hips still."
+  ],
+  "seconds": 2.04,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3699"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "mountain-climber",
+  "name": "Mountain climber",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors",
+   "shoulders"
+  ],
+  "steps": [
+   "Start in a push-up position.",
+   "Bring one knee towards your chest.",
+   "Switch legs quickly, as if you were running."
+  ],
+  "seconds": 0.86,
+  "startFrame": 0,
+  "peakFrame": 14,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0630"
+   ],
+   "freeExerciseDb": [
+    "Mountain_Climbers"
+   ]
+  }
+ },
+ {
+  "id": "russian-twist",
+  "name": "Russian twist",
+  "group": "core",
+  "equipment": "ball",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "steps": [
+   "Sit with bent knees and lean back a little.",
+   "Turn and bring the ball to one side.",
+   "Turn to the other side."
+  ],
+  "seconds": 1.6,
+  "startFrame": 0,
+  "peakFrame": 27,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0846"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dumbbell-side-bend",
+  "name": "Dumbbell side bend",
+  "group": "core",
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand tall with a dumbbell in one hand.",
+   "Bend to that side.",
+   "Pull yourself back up with the muscles of your waist."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0407"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Side_Bend"
+   ]
+  }
+ },
+ {
+  "id": "hanging-knee-raise",
+  "name": "Hanging knee raise",
+  "group": "core",
+  "equipment": "bar",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Hang from a bar with straight arms.",
+   "Pull your knees up to your chest.",
+   "Lower them without swinging."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "hanging-leg-raise",
+  "name": "Hanging leg raise",
+  "group": "core",
+  "equipment": "bar",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Hang from a bar with straight arms.",
+   "Raise your straight legs to hip height or higher.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0472",
+    "0475"
+   ],
+   "freeExerciseDb": [
+    "Hanging_Leg_Raise"
+   ]
+  }
+ },
+ {
+  "id": "ab-wheel-rollout",
+  "name": "Ab wheel rollout",
+  "group": "core",
+  "equipment": "wheel",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "back"
+  ],
+  "steps": [
+   "Kneel and hold the wheel under your shoulders.",
+   "Roll forward slowly and keep your back flat.",
+   "Pull the wheel back towards your knees."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0857"
+   ],
+   "freeExerciseDb": [
+    "Ab_Roller"
+   ]
+  }
+ },
+ {
+  "id": "bird-dog",
+  "name": "Bird dog",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "lower back",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "shoulders"
+  ],
+  "steps": [
+   "Start on your hands and knees.",
+   "Stretch one arm forward and the opposite leg back.",
+   "Come back and change sides."
+  ],
+  "seconds": 4.2,
+  "startFrame": 0,
+  "peakFrame": 93,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "jumping-jack",
+  "name": "Jumping jack",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "calves",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "steps": [
+   "Stand with your feet together and your arms down.",
+   "Jump your feet apart and swing your arms up.",
+   "Jump back to the start."
+  ],
+  "seconds": 0.9,
+  "startFrame": 0,
+  "peakFrame": 14,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "3224"
+   ],
+   "freeExerciseDb": [
+    "Jumping_Jacks"
+   ]
+  }
+ },
+ {
+  "id": "high-knees",
+  "name": "High knees",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Run on the spot and lift your knees to hip height.",
+   "Pump your arms.",
+   "Stay on the balls of your feet."
+  ],
+  "seconds": 0.74,
+  "startFrame": 0,
+  "peakFrame": 12,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "High_Knees"
+   ]
+  }
+ },
+ {
+  "id": "butt-kicks",
+  "name": "Butt kicks",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Run on the spot.",
+   "Kick your heels up towards your glutes.",
+   "Keep your knees pointing down."
+  ],
+  "seconds": 0.74,
+  "startFrame": 0,
+  "peakFrame": 12,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Butt_Kicks"
+   ]
+  }
+ },
+ {
+  "id": "running",
+  "name": "Running",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "glutes"
+  ],
+  "steps": [
+   "Run with a slight forward lean.",
+   "Let your foot land under your body.",
+   "Swing your arms from the shoulders."
+  ],
+  "seconds": 0.72,
+  "startFrame": 0,
+  "peakFrame": 18,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "0685",
+    "0684"
+   ],
+   "freeExerciseDb": [
+    "Running_Outdoor"
+   ]
+  }
+ },
+ {
+  "id": "march-in-place",
+  "name": "March in place",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "calves"
+  ],
+  "steps": [
+   "Stand tall.",
+   "Lift one knee to hip height and swing the opposite arm.",
+   "Change legs at a steady pace."
+  ],
+  "seconds": 1.2,
+  "startFrame": 0,
+  "peakFrame": 20,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "burpee",
+  "name": "Burpee",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "shoulders"
+  ],
+  "steps": [
+   "Squat down and put your hands on the floor.",
+   "Jump your feet back into a push-up position, then forward again.",
+   "Stand up and jump with your arms over your head."
+  ],
+  "seconds": 2.56,
+  "startFrame": 0,
+  "peakFrame": 62,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [
+    "1160"
+   ],
+   "freeExerciseDb": [
+    "Burpees"
+   ]
+  }
+ },
+ {
+  "id": "box-jump",
+  "name": "Box jump",
+  "group": "cardio",
+  "equipment": "box",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Stand in front of a sturdy box.",
+   "Swing your arms and jump onto it with both feet.",
+   "Stand tall, then step or jump back down."
+  ],
+  "seconds": 2.62,
+  "startFrame": 0,
+  "peakFrame": 41,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Front_Box_Jump"
+   ]
+  }
+ },
+ {
+  "id": "shadow-boxing",
+  "name": "Shadow boxing",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "abs"
+  ],
+  "steps": [
+   "Stand with one foot in front and your hands up.",
+   "Punch straight ahead with one hand.",
+   "Pull it back quickly and punch with the other."
+  ],
+  "seconds": 0.82,
+  "startFrame": 0,
+  "peakFrame": 14,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Shadow_Boxing"
+   ]
+  }
+ },
+ {
+  "id": "rowing-machine",
+  "name": "Rowing machine",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "hamstrings"
+  ],
+  "steps": [
+   "Start with bent knees and straight arms.",
+   "Push with your legs, then lean back and pull the handle to your belly.",
+   "Reach forward and slide back in."
+  ],
+  "seconds": 2.08,
+  "startFrame": 0,
+  "peakFrame": 29,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Rowing_Stationary"
+   ]
+  }
+ },
+ {
+  "id": "stationary-bike",
+  "name": "Stationary bike",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "calves"
+  ],
+  "steps": [
+   "Set the saddle so your knee stays slightly bent at the bottom.",
+   "Push down and pull up in smooth circles.",
+   "Keep your back long and your shoulders loose."
+  ],
+  "seconds": 0.96,
+  "startFrame": 0,
+  "peakFrame": 24,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2138"
+   ],
+   "freeExerciseDb": [
+    "Bicycling_Stationary"
+   ]
+  }
  },
  {
   "id": "cat-cow",
@@ -410,7 +3125,12 @@
   ],
   "seconds": 3.2,
   "startFrame": 0,
-  "peakFrame": 51
+  "peakFrame": 51,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
  },
  {
   "id": "childs-pose",
@@ -432,7 +3152,558 @@
   ],
   "seconds": 4.4,
   "startFrame": 0,
-  "peakFrame": 48
+  "peakFrame": 48,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Childs_Pose"
+   ]
+  }
+ },
+ {
+  "id": "downward-dog",
+  "name": "Downward dog",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings",
+   "back"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "shoulders"
+  ],
+  "steps": [
+   "Start in a push-up position.",
+   "Push your hips up and back until your body forms a triangle.",
+   "Press your heels towards the floor and breathe."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "cobra-stretch",
+  "name": "Cobra stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Lie face down with your hands under your shoulders.",
+   "Push your chest up and keep your hips on the floor.",
+   "Hold and breathe slowly."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "standing-forward-fold",
+  "name": "Standing forward fold",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower back",
+   "calves"
+  ],
+  "steps": [
+   "Stand tall with soft knees.",
+   "Fold forward from your hips and let your head hang.",
+   "Hold and breathe, then roll up slowly."
+  ],
+  "seconds": 4.4,
+  "startFrame": 0,
+  "peakFrame": 51,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Standing_Toe_Touches"
+   ]
+  }
+ },
+ {
+  "id": "standing-quad-stretch",
+  "name": "Standing quad stretch",
+  "group": "stretch",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Hold a chair for balance.",
+   "Bend one knee and hold your foot behind you.",
+   "Keep your knees together and breathe."
+  ],
+  "seconds": 4,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "kneeling-hip-flexor-stretch",
+  "name": "Kneeling hip flexor stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors"
+  ],
+  "secondaryMuscles": [
+   "quads"
+  ],
+  "steps": [
+   "Kneel on one knee with the other foot in front.",
+   "Shift your hips forward and keep your back straight.",
+   "Reach up and hold."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Kneeling_Hip_Flexor"
+   ]
+  }
+ },
+ {
+  "id": "seated-forward-fold",
+  "name": "Seated forward fold",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower back",
+   "calves"
+  ],
+  "steps": [
+   "Sit with your legs straight in front of you.",
+   "Reach forward from your hips towards your feet.",
+   "Hold and breathe."
+  ],
+  "seconds": 4.3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "knee-to-chest-stretch",
+  "name": "Knee-to-chest stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Lie on your back with your legs straight.",
+   "Pull one knee towards your chest with both hands.",
+   "Hold, then change legs."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "One_Knee_To_Chest"
+   ]
+  }
+ },
+ {
+  "id": "standing-side-stretch",
+  "name": "Standing side stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Stand tall with your feet hip-width apart.",
+   "Reach one arm over your head and bend to the side.",
+   "Hold, then change sides."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Standing_Lateral_Stretch"
+   ]
+  }
+ },
+ {
+  "id": "warrior-two",
+  "name": "Warrior two",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "quads",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Stand with your feet wide apart.",
+   "Bend one knee and lift your arms to shoulder height.",
+   "Look over your front hand and hold."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "warrior-one",
+  "name": "Warrior one",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "hip flexors"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Take a long step forward.",
+   "Bend the front knee and reach both arms up.",
+   "Hold and breathe."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "tree-pose",
+  "name": "Tree pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Stand on one leg.",
+   "Rest the other foot against the inside of your thigh.",
+   "Bring your hands together over your head and balance."
+  ],
+  "seconds": 4.2,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "triangle-pose",
+  "name": "Triangle pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "back",
+  "primaryMuscles": [
+   "hamstrings",
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "steps": [
+   "Stand with your feet wide and your arms out.",
+   "Reach down to one foot and point the other arm up.",
+   "Hold, then change sides."
+  ],
+  "seconds": 4.3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "boat-pose",
+  "name": "Boat pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Sit with bent knees and lean back a little.",
+   "Straighten your legs and reach your arms forward.",
+   "Hold and keep your chest open."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "chair-pose",
+  "name": "Chair pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "lower back"
+  ],
+  "steps": [
+   "Stand with your feet together.",
+   "Bend your knees as if you sat on a chair and raise your arms.",
+   "Hold and breathe."
+  ],
+  "seconds": 3.8,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "wall-calf-stretch",
+  "name": "Wall calf stretch",
+  "group": "stretch",
+  "equipment": "wall",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Put your hands on a wall and step one foot back.",
+   "Press the back heel down and bend the front knee.",
+   "Hold, then change legs."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1377",
+    "1407"
+   ],
+   "freeExerciseDb": [
+    "Calf_Stretch_Hands_Against_Wall"
+   ]
+  }
+ },
+ {
+  "id": "neck-side-stretch",
+  "name": "Neck side stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "traps"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand or sit tall.",
+   "Tilt your head towards one shoulder.",
+   "Hold, then change sides."
+  ],
+  "seconds": 5.6,
+  "startFrame": 0,
+  "peakFrame": 117,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1403"
+   ],
+   "freeExerciseDb": [
+    "Side_Neck_Stretch"
+   ]
+  }
+ },
+ {
+  "id": "overhead-triceps-stretch",
+  "name": "Overhead triceps stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "back",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Reach one arm up and bend the elbow behind your head.",
+   "Pull the elbow gently with your other hand.",
+   "Hold, then change arms."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0643",
+    "0817"
+   ],
+   "freeExerciseDb": [
+    "Triceps_Stretch"
+   ]
+  }
+ },
+ {
+  "id": "standing-chest-stretch",
+  "name": "Standing chest stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Stand tall and join your hands behind your back.",
+   "Straighten your arms and lift them a little.",
+   "Open your chest and breathe."
+  ],
+  "seconds": 3.8,
+  "startFrame": 0,
+  "peakFrame": 42,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "leg-swings",
+  "name": "Leg swings",
+  "group": "stretch",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "steps": [
+   "Hold a chair or a wall for balance.",
+   "Swing one leg forward and back.",
+   "Keep your body tall and the swing relaxed."
+  ],
+  "seconds": 1.44,
+  "startFrame": 0,
+  "peakFrame": 22,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Front_Leg_Raises"
+   ]
+  }
  },
  {
   "id": "sit-to-stand",
@@ -455,6 +3726,3484 @@
   ],
   "seconds": 3.4,
   "startFrame": 0,
-  "peakFrame": 54
+  "peakFrame": 54,
+  "animation": true,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-march",
+  "name": "Seated march",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "steps": [
+   "Sit tall with your feet flat.",
+   "Lift one knee and swing the opposite arm.",
+   "Change legs at a steady pace."
+  ],
+  "seconds": 1.32,
+  "startFrame": 0,
+  "peakFrame": 22,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-knee-extension",
+  "name": "Seated knee extension",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit tall with your feet flat.",
+   "Straighten one leg until it is level.",
+   "Lower it slowly, then change legs."
+  ],
+  "seconds": 2.75,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-arm-raise",
+  "name": "Seated arm raise",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Sit tall with your arms at your sides.",
+   "Raise both arms forward and up.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-dumbbell-curl",
+  "name": "Seated dumbbell curl",
+  "group": "chair",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Sit tall with a light dumbbell in each hand.",
+   "Bend your elbows and lift the weights.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0391",
+    "1677"
+   ],
+   "freeExerciseDb": [
+    "Seated_Dumbbell_Curl"
+   ]
+  }
+ },
+ {
+  "id": "seated-shoulder-press",
+  "name": "Seated shoulder press",
+  "group": "chair",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Sit tall with light dumbbells at your shoulders.",
+   "Press them over your head.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0405"
+   ],
+   "freeExerciseDb": [
+    "Seated_Dumbbell_Press",
+    "Dumbbell_Shoulder_Press"
+   ]
+  }
+ },
+ {
+  "id": "seated-band-row",
+  "name": "Seated band row",
+  "group": "chair",
+  "equipment": "band",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Sit tall and loop a band around your feet.",
+   "Pull your elbows back along your sides.",
+   "Let your arms go forward slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-forward-bend",
+  "name": "Seated forward bend",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "lower back"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Sit with your feet flat and a little apart.",
+   "Roll forward slowly and let your arms hang.",
+   "Hold, then roll up again."
+  ],
+  "seconds": 4,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-cat-cow",
+  "name": "Seated cat-cow",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Sit tall with your hands on your knees.",
+   "Round your back and look down.",
+   "Then lift your chest and look slightly up."
+  ],
+  "seconds": 3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-ankle-pumps",
+  "name": "Seated ankle pumps",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit tall and stretch one leg out.",
+   "Pull your toes towards you.",
+   "Point them away again at a steady pace."
+  ],
+  "seconds": 1.44,
+  "startFrame": 0,
+  "peakFrame": 25,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "supported-heel-raise",
+  "name": "Supported heel raise",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Stand behind a chair and hold it.",
+   "Rise onto your toes.",
+   "Lower your heels slowly."
+  ],
+  "seconds": 2.55,
+  "startFrame": 0,
+  "peakFrame": 38,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1373"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "leg-press",
+  "name": "Leg press",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Sit back and put your feet on the plate, as wide as your shoulders.",
+   "Bend your knees and let the plate come towards you.",
+   "Push it away and keep your knees a little soft."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0739",
+    "1463",
+    "1464"
+   ],
+   "freeExerciseDb": [
+    "Leg_Press"
+   ]
+  }
+ },
+ {
+  "id": "hack-squat",
+  "name": "Hack squat",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "steps": [
+   "Lean against the pad with your shoulders under the rests.",
+   "Bend your knees and slide down slowly.",
+   "Push through your feet until you stand again."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0743"
+   ],
+   "freeExerciseDb": [
+    "Hack_Squat"
+   ]
+  }
+ },
+ {
+  "id": "seated-leg-curl",
+  "name": "Seated leg curl",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Sit with your legs on the lower pad.",
+   "Bend your knees and press the pad down and back.",
+   "Let it come up slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0599"
+   ],
+   "freeExerciseDb": [
+    "Seated_Leg_Curl"
+   ]
+  }
+ },
+ {
+  "id": "hip-abduction-machine",
+  "name": "Hip abduction machine",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit tall with the pads on the outside of your knees.",
+   "Press your knees apart.",
+   "Bring them back slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0597"
+   ],
+   "freeExerciseDb": [
+    "Thigh_Abductor"
+   ]
+  }
+ },
+ {
+  "id": "hip-adduction-machine",
+  "name": "Hip adduction machine",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "adductors"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit tall with the pads on the inside of your knees.",
+   "Squeeze your knees together.",
+   "Let them open slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0598"
+   ],
+   "freeExerciseDb": [
+    "Thigh_Adductor"
+   ]
+  }
+ },
+ {
+  "id": "seated-calf-raise",
+  "name": "Seated calf raise",
+  "group": "legs",
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit down and hold a dumbbell on your knees.",
+   "Push up onto your toes.",
+   "Lower your heels slowly."
+  ],
+  "seconds": 2.35,
+  "startFrame": 0,
+  "peakFrame": 35,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1379"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "name": "Trap bar deadlift",
+  "group": "legs",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "back"
+  ],
+  "steps": [
+   "Stand inside the bar and hold both handles.",
+   "Keep your back flat and push the floor away.",
+   "Stand tall, then lower the bar the same way."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0811"
+   ],
+   "freeExerciseDb": [
+    "Trap_Bar_Deadlift"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-romanian-deadlift",
+  "name": "Dumbbell Romanian deadlift",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Hold the dumbbells in front of your thighs.",
+   "Push your hips back and slide the weights down your legs.",
+   "Stop when you feel a stretch, then stand up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1459"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dumbbell-squat",
+  "name": "Dumbbell squat",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Stand with a dumbbell in each hand.",
+   "Sit back and down with a flat back.",
+   "Push the floor away and stand up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0413"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Squat"
+   ]
+  }
+ },
+ {
+  "id": "walking-lunge",
+  "name": "Walking lunge",
+  "group": "legs",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "steps": [
+   "Hold a dumbbell in each hand.",
+   "Take a long step and lower the back knee towards the floor.",
+   "Stand up and step straight into the next lunge."
+  ],
+  "seconds": 2.64,
+  "startFrame": 0,
+  "peakFrame": 61,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "curtsy-lunge",
+  "name": "Curtsy lunge",
+  "group": "legs",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "adductors"
+  ],
+  "steps": [
+   "Stand tall with your hands on your hips.",
+   "Step one foot behind and across the other, and bend both knees.",
+   "Push back up and change sides."
+  ],
+  "seconds": 2.4,
+  "startFrame": 0,
+  "peakFrame": 39,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3769"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "lateral-band-walk",
+  "name": "Lateral band walk",
+  "group": "legs",
+  "equipment": "band",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "quads"
+  ],
+  "steps": [
+   "Put a band around your legs and bend your knees a little.",
+   "Take a wide step to the side.",
+   "Bring the other foot closer without letting the band go loose."
+  ],
+  "seconds": 2.2,
+  "startFrame": 0,
+  "peakFrame": 36,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0628"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "cable-kickback",
+  "name": "Cable kickback",
+  "group": "legs",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Fix the cable to one ankle and hold the machine.",
+   "Move that leg back in a wide arc.",
+   "Bring it forward slowly and keep your back still."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0228"
+   ],
+   "freeExerciseDb": [
+    "One-Legged_Cable_Kickback"
+   ]
+  }
+ },
+ {
+  "id": "nordic-curl",
+  "name": "Nordic curl",
+  "group": "legs",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "steps": [
+   "Kneel down and let somebody or something heavy hold your feet.",
+   "Lean forward slowly with a straight body.",
+   "Pull yourself back up with the back of your thighs."
+  ],
+  "seconds": 3.3,
+  "startFrame": 0,
+  "peakFrame": 59,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Floor_Glute-Ham_Raise"
+   ]
+  }
+ },
+ {
+  "id": "kettlebell-deadlift",
+  "name": "Kettlebell deadlift",
+  "group": "legs",
+  "equipment": "kettlebell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "lower back",
+   "quads"
+  ],
+  "steps": [
+   "Stand over the kettlebell with your feet hip-width apart.",
+   "Push your hips back and take the handle with a flat back.",
+   "Push the floor away and stand tall."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "incline-bench-press",
+  "name": "Incline bench press",
+  "group": "chest",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Lie back on a bench set to about 45 degrees.",
+   "Lower the bar to the top of your chest.",
+   "Press it up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0047"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Incline_Bench_Press_-_Medium_Grip"
+   ]
+  }
+ },
+ {
+  "id": "decline-bench-press",
+  "name": "Decline bench press",
+  "group": "chest",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Lie on a bench that slopes down and hook your feet in.",
+   "Lower the bar to the bottom of your chest.",
+   "Press it up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0033"
+   ],
+   "freeExerciseDb": [
+    "Decline_Barbell_Bench_Press"
+   ]
+  }
+ },
+ {
+  "id": "machine-chest-press",
+  "name": "Machine chest press",
+  "group": "chest",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Sit with your back against the pad and hold the handles at chest height.",
+   "Push them forward until your arms are straight.",
+   "Let them come back slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0576",
+    "0577"
+   ],
+   "freeExerciseDb": [
+    "Machine_Bench_Press",
+    "Leverage_Chest_Press"
+   ]
+  }
+ },
+ {
+  "id": "pec-deck",
+  "name": "Pec deck",
+  "group": "chest",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Sit tall and hold the handles with your arms wide.",
+   "Bring your hands together in front of your chest.",
+   "Open your arms slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0596"
+   ],
+   "freeExerciseDb": [
+    "Butterfly"
+   ]
+  }
+ },
+ {
+  "id": "diamond-push-up",
+  "name": "Diamond push-up",
+  "group": "chest",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps",
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "abs"
+  ],
+  "steps": [
+   "Start in a push-up position with your hands close together under your chest.",
+   "Lower your chest to your hands and keep your elbows close.",
+   "Push up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0283"
+   ],
+   "freeExerciseDb": [
+    "Push-Ups_-_Close_Triceps_Position"
+   ]
+  }
+ },
+ {
+  "id": "t-bar-row",
+  "name": "T-bar row",
+  "group": "back",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lower back"
+  ],
+  "steps": [
+   "Stand over the bar and lean forward with a flat back.",
+   "Pull the handle to your belly.",
+   "Lower it until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "T-Bar_Row_with_Handle"
+   ]
+  }
+ },
+ {
+  "id": "dumbbell-bent-over-row",
+  "name": "Dumbbell bent-over row",
+  "group": "back",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lower back"
+  ],
+  "steps": [
+   "Lean forward with a flat back and let the dumbbells hang.",
+   "Pull them to your hips and keep your elbows close.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0293"
+   ],
+   "freeExerciseDb": [
+    "Bent_Over_Two-Dumbbell_Row",
+    "Bent_Over_Two-Dumbbell_Row_With_Palms_In"
+   ]
+  }
+ },
+ {
+  "id": "chest-supported-row",
+  "name": "Chest-supported row",
+  "group": "back",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie face down on a sloped bench with a dumbbell in each hand.",
+   "Pull the weights to your sides.",
+   "Lower them until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0327"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Incline_Row"
+   ]
+  }
+ },
+ {
+  "id": "back-extension",
+  "name": "Back extension",
+  "group": "back",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "lower back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "steps": [
+   "Stand in the machine with the pad just below your hips.",
+   "Bend forward and keep your back flat.",
+   "Raise your chest until your body is one straight line."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0489"
+   ],
+   "freeExerciseDb": [
+    "Hyperextensions_Back_Extensions"
+   ]
+  }
+ },
+ {
+  "id": "barbell-shrug",
+  "name": "Barbell shrug",
+  "group": "back",
+  "equipment": "barbell",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Hold the bar in front of your thighs with straight arms.",
+   "Lift your shoulders towards your ears.",
+   "Pause for a moment and lower them slowly."
+  ],
+  "seconds": 2.05,
+  "startFrame": 0,
+  "peakFrame": 32,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0095"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Shrug"
+   ]
+  }
+ },
+ {
+  "id": "machine-row",
+  "name": "Machine row",
+  "group": "back",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back"
+  ],
+  "secondaryMuscles": [
+   "biceps"
+  ],
+  "steps": [
+   "Sit with your chest against the pad and hold the handles.",
+   "Pull your elbows back and squeeze your shoulder blades.",
+   "Let the handles go forward slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1350"
+   ],
+   "freeExerciseDb": [
+    "Leverage_Iso_Row"
+   ]
+  }
+ },
+ {
+  "id": "arnold-press",
+  "name": "Arnold press",
+  "group": "shoulders",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Sit down and hold the dumbbells in front of your chin with your palms towards you.",
+   "Open your elbows to the sides and turn your palms forward.",
+   "Press up, then go back the same way."
+  ],
+  "seconds": 2.35,
+  "startFrame": 0,
+  "peakFrame": 38,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2137",
+    "0287"
+   ],
+   "freeExerciseDb": [
+    "Arnold_Dumbbell_Press"
+   ]
+  }
+ },
+ {
+  "id": "push-press",
+  "name": "Push press",
+  "group": "shoulders",
+  "equipment": "barbell",
+  "level": "advanced",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "quads"
+  ],
+  "steps": [
+   "Hold the bar at your shoulders.",
+   "Bend your knees a little.",
+   "Push with your legs and press the bar over your head."
+  ],
+  "seconds": 2.2,
+  "startFrame": 0,
+  "peakFrame": 33,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Push_Press"
+   ]
+  }
+ },
+ {
+  "id": "cable-lateral-raise",
+  "name": "Cable lateral raise",
+  "group": "shoulders",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "steps": [
+   "Stand next to a low cable and hold it with the far hand.",
+   "Lift that arm out to shoulder height.",
+   "Lower it slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0192"
+   ],
+   "freeExerciseDb": [
+    "Standing_Low-Pulley_Deltoid_Raise"
+   ]
+  }
+ },
+ {
+  "id": "machine-shoulder-press",
+  "name": "Machine shoulder press",
+  "group": "shoulders",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Sit with your back against the pad and hold the handles next to your shoulders.",
+   "Press them up until your arms are straight.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0603",
+    "0587",
+    "0869",
+    "2318"
+   ],
+   "freeExerciseDb": [
+    "Machine_Shoulder_Military_Press",
+    "Leverage_Shoulder_Press"
+   ]
+  }
+ },
+ {
+  "id": "reverse-pec-deck",
+  "name": "Reverse pec deck",
+  "group": "shoulders",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "traps",
+   "back"
+  ],
+  "steps": [
+   "Sit facing the machine and hold the handles in front of you.",
+   "Pull your arms apart until they are level with your shoulders.",
+   "Bring them back slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0602",
+    "0601"
+   ],
+   "freeExerciseDb": [
+    "Reverse_Machine_Flyes"
+   ]
+  }
+ },
+ {
+  "id": "rear-delt-fly",
+  "name": "Rear delt fly",
+  "group": "shoulders",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "traps",
+   "back"
+  ],
+  "steps": [
+   "Lean forward with a flat back and let the dumbbells hang.",
+   "Lift your arms out to the sides, up to shoulder height.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0383"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "band-external-rotation",
+  "name": "Band external rotation",
+  "group": "shoulders",
+  "equipment": "band",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Hold a band in front of you and keep your elbows at your sides.",
+   "Turn your forearms outwards.",
+   "Come back slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "close-grip-bench-press",
+  "name": "Close-grip bench press",
+  "group": "arms",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on the bench and hold the bar as wide as your shoulders.",
+   "Lower it to your chest and keep your elbows close to your body.",
+   "Press it up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0030"
+   ],
+   "freeExerciseDb": [
+    "Close-Grip_Barbell_Bench_Press"
+   ]
+  }
+ },
+ {
+  "id": "overhead-cable-extension",
+  "name": "Overhead cable extension",
+  "group": "arms",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Stand with your back to the cable and hold the rope behind your head.",
+   "Straighten your arms and keep your elbows still.",
+   "Bend them again slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0194",
+    "1722",
+    "1724"
+   ],
+   "freeExerciseDb": [
+    "Triceps_Overhead_Extension_with_Rope"
+   ]
+  }
+ },
+ {
+  "id": "incline-dumbbell-curl",
+  "name": "Incline dumbbell curl",
+  "group": "arms",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Sit back on a sloped bench and let your arms hang.",
+   "Curl the dumbbells and keep your upper arms still.",
+   "Lower them all the way."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0318",
+    "0315",
+    "0317"
+   ],
+   "freeExerciseDb": [
+    "Incline_Dumbbell_Curl"
+   ]
+  }
+ },
+ {
+  "id": "spider-curl",
+  "name": "Spider curl",
+  "group": "arms",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Lie face down on a sloped bench and let your arms hang.",
+   "Curl the dumbbells towards your shoulders.",
+   "Lower them slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0374"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Prone_Incline_Curl"
+   ]
+  }
+ },
+ {
+  "id": "band-curl",
+  "name": "Band curl",
+  "group": "arms",
+  "equipment": "band",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "steps": [
+   "Stand on a band and hold its ends.",
+   "Curl your hands to your shoulders.",
+   "Lower them slowly against the pull."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "wrist-curl",
+  "name": "Wrist curl",
+  "group": "arms",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "forearms"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Sit down and rest your forearms on your thighs.",
+   "Let the weight bend your wrist down.",
+   "Curl it up as far as you can."
+  ],
+  "seconds": 2,
+  "startFrame": 0,
+  "peakFrame": 32,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0401"
+   ],
+   "freeExerciseDb": [
+    "Seated_Dumbbell_Palms-Up_Wrist_Curl"
+   ]
+  }
+ },
+ {
+  "id": "high-plank",
+  "name": "High plank",
+  "group": "core",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "quads"
+  ],
+  "steps": [
+   "Put your hands under your shoulders and stretch your legs back.",
+   "Lift your knees until your body is straight.",
+   "Hold and keep breathing."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 36,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "reverse-plank",
+  "name": "Reverse plank",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "lower back"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "hamstrings"
+  ],
+  "steps": [
+   "Sit with straight legs and put your hands behind you.",
+   "Lift your hips until your body is straight.",
+   "Hold, then lower slowly."
+  ],
+  "seconds": 3.9,
+  "startFrame": 0,
+  "peakFrame": 39,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "plank-up-down",
+  "name": "Plank up-down",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Start on your forearms with a straight body.",
+   "Push up onto one hand, then the other.",
+   "Go back down one arm at a time."
+  ],
+  "seconds": 2.2,
+  "startFrame": 0,
+  "peakFrame": 53,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3665"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "toe-touch-crunch",
+  "name": "Toe touch crunch",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Lie on your back with your legs and arms up.",
+   "Lift your shoulders and reach for your toes.",
+   "Lower your shoulders slowly."
+  ],
+  "seconds": 1.9,
+  "startFrame": 0,
+  "peakFrame": 28,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Toe_Touchers"
+   ]
+  }
+ },
+ {
+  "id": "cable-crunch",
+  "name": "Cable crunch",
+  "group": "core",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "steps": [
+   "Kneel in front of a high cable and hold the rope next to your head.",
+   "Curl your chest down towards your knees.",
+   "Come up slowly and keep your hips still."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0175"
+   ],
+   "freeExerciseDb": [
+    "Cable_Crunch"
+   ]
+  }
+ },
+ {
+  "id": "wood-chop",
+  "name": "Wood chop",
+  "group": "core",
+  "equipment": "cable",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "shoulders"
+  ],
+  "steps": [
+   "Stand next to a high cable and hold it with both hands.",
+   "Pull it down and across your body to the other hip.",
+   "Go back up with control."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Standing_Cable_Wood_Chop"
+   ]
+  }
+ },
+ {
+  "id": "captains-chair-knee-raise",
+  "name": "Captain's chair knee raise",
+  "group": "core",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Rest your forearms on the pads and let your legs hang.",
+   "Pull your knees up to your chest.",
+   "Lower them without swinging."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Knee_Hip_Raise_On_Parallel_Bars"
+   ]
+  }
+ },
+ {
+  "id": "bear-crawl",
+  "name": "Bear crawl",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "quads"
+  ],
+  "steps": [
+   "Start on your hands and toes with your knees just off the floor.",
+   "Move one hand and the opposite foot forward.",
+   "Change sides and keep your back flat."
+  ],
+  "seconds": 1.2,
+  "startFrame": 0,
+  "peakFrame": 27,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3360"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "side-plank-hip-dip",
+  "name": "Side plank hip dip",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "glutes"
+  ],
+  "steps": [
+   "Hold a side plank on one forearm.",
+   "Lower your hips until they almost touch the floor.",
+   "Lift them back up, and change sides later."
+  ],
+  "seconds": 1.65,
+  "startFrame": 0,
+  "peakFrame": 28,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "toes-to-bar",
+  "name": "Toes to bar",
+  "group": "core",
+  "equipment": "bar",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors",
+   "back"
+  ],
+  "steps": [
+   "Hang from a bar with straight arms.",
+   "Lift your legs until your toes touch the bar.",
+   "Lower them without swinging."
+  ],
+  "seconds": 2.3,
+  "startFrame": 0,
+  "peakFrame": 35,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0473"
+   ],
+   "freeExerciseDb": [
+    "Hanging_Pike"
+   ]
+  }
+ },
+ {
+  "id": "inchworm",
+  "name": "Inchworm",
+  "group": "core",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Stand tall, then bend forward and put your hands on the floor.",
+   "Walk your hands out until your body is straight.",
+   "Walk them back and stand up."
+  ],
+  "seconds": 4.45,
+  "startFrame": 0,
+  "peakFrame": 68,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1471"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "walking",
+  "name": "Walking",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "glutes"
+  ],
+  "steps": [
+   "Stand tall and look ahead.",
+   "Land on your heel and roll over your foot.",
+   "Let your arms swing with each step."
+  ],
+  "seconds": 1.08,
+  "startFrame": 0,
+  "peakFrame": 27,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Walking_Outdoor"
+   ]
+  }
+ },
+ {
+  "id": "farmers-walk",
+  "name": "Farmer's walk",
+  "group": "cardio",
+  "equipment": "dumbbells",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "forearms",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "calves"
+  ],
+  "steps": [
+   "Hold a heavy dumbbell in each hand.",
+   "Walk with small, quick steps.",
+   "Keep your shoulders back and your body tall."
+  ],
+  "seconds": 1.08,
+  "startFrame": 0,
+  "peakFrame": 27,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2133"
+   ],
+   "freeExerciseDb": [
+    "Farmers_Walk"
+   ]
+  }
+ },
+ {
+  "id": "treadmill-run",
+  "name": "Treadmill run",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "glutes"
+  ],
+  "steps": [
+   "Start slowly and stand in the middle of the belt.",
+   "Land with your foot under your body.",
+   "Look ahead and swing your arms."
+  ],
+  "seconds": 0.72,
+  "startFrame": 0,
+  "peakFrame": 18,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Running_Treadmill",
+    "Jogging_Treadmill"
+   ]
+  }
+ },
+ {
+  "id": "jump-rope",
+  "name": "Jump rope",
+  "group": "cardio",
+  "equipment": "rope",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "forearms"
+  ],
+  "steps": [
+   "Hold the handles at hip height.",
+   "Turn the rope with your wrists.",
+   "Jump just high enough to let it pass."
+  ],
+  "seconds": 0.6,
+  "startFrame": 0,
+  "peakFrame": 9,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2612"
+   ],
+   "freeExerciseDb": [
+    "Rope_Jumping"
+   ]
+  }
+ },
+ {
+  "id": "jump-lunge",
+  "name": "Jump lunge",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "steps": [
+   "Start in a deep lunge.",
+   "Jump up and change legs in the air.",
+   "Land softly and go straight into the next jump."
+  ],
+  "seconds": 1.36,
+  "startFrame": 0,
+  "peakFrame": 32,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3582"
+   ],
+   "freeExerciseDb": [
+    "Scissors_Jump"
+   ]
+  }
+ },
+ {
+  "id": "tuck-jump",
+  "name": "Tuck jump",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "abs",
+   "hip flexors"
+  ],
+  "steps": [
+   "Bend your knees and swing your arms back.",
+   "Jump up and pull your knees to your chest.",
+   "Land softly with bent knees."
+  ],
+  "seconds": 1.16,
+  "startFrame": 0,
+  "peakFrame": 19,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Knee_Tuck_Jump"
+   ]
+  }
+ },
+ {
+  "id": "star-jump",
+  "name": "Star jump",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "quads",
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "glutes"
+  ],
+  "steps": [
+   "Bend your knees and bring your arms in.",
+   "Jump up and stretch arms and legs out like a star.",
+   "Land softly with bent knees."
+  ],
+  "seconds": 0.95,
+  "startFrame": 0,
+  "peakFrame": 16,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3223"
+   ],
+   "freeExerciseDb": [
+    "Star_Jump"
+   ]
+  }
+ },
+ {
+  "id": "skater-jump",
+  "name": "Skater jump",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "calves"
+  ],
+  "steps": [
+   "Stand on one leg with a bent knee.",
+   "Jump sideways to the other leg.",
+   "Land softly, find your balance and jump back."
+  ],
+  "seconds": 1.64,
+  "startFrame": 0,
+  "peakFrame": 28,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3361"
+   ],
+   "freeExerciseDb": [
+    "Lateral_Bound"
+   ]
+  }
+ },
+ {
+  "id": "elliptical",
+  "name": "Elliptical",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "back"
+  ],
+  "steps": [
+   "Stand tall on the pedals and hold the handles.",
+   "Push and pull with arms and legs together.",
+   "Keep your feet flat and your pace even."
+  ],
+  "seconds": 1.02,
+  "startFrame": 0,
+  "peakFrame": 26,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2141"
+   ],
+   "freeExerciseDb": [
+    "Elliptical_Trainer"
+   ]
+  }
+ },
+ {
+  "id": "thruster",
+  "name": "Thruster",
+  "group": "cardio",
+  "equipment": "barbell",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "triceps"
+  ],
+  "steps": [
+   "Squat down with the bar on the front of your shoulders.",
+   "Stand up fast.",
+   "Use the speed to press the bar over your head."
+  ],
+  "seconds": 2.25,
+  "startFrame": 0,
+  "peakFrame": 33,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3305"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "power-clean",
+  "name": "Power clean",
+  "group": "cardio",
+  "equipment": "barbell",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "hamstrings",
+   "back"
+  ],
+  "secondaryMuscles": [
+   "quads",
+   "traps"
+  ],
+  "steps": [
+   "Lift the bar from the floor with a flat back.",
+   "Jump up and pull it high.",
+   "Drop under it, catch it on your shoulders and stand up."
+  ],
+  "seconds": 3.31,
+  "startFrame": 0,
+  "peakFrame": 56,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0648"
+   ],
+   "freeExerciseDb": [
+    "Power_Clean"
+   ]
+  }
+ },
+ {
+  "id": "wall-ball",
+  "name": "Wall ball",
+  "group": "cardio",
+  "equipment": "ball",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "triceps"
+  ],
+  "steps": [
+   "Hold the ball at your chest and squat down.",
+   "Stand up fast and throw the ball high against the wall.",
+   "Catch it and go into the next squat."
+  ],
+  "seconds": 1.82,
+  "startFrame": 0,
+  "peakFrame": 27,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "ball-slam",
+  "name": "Ball slam",
+  "group": "cardio",
+  "equipment": "ball",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "back"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "steps": [
+   "Lift the ball over your head and stretch.",
+   "Throw it down in front of your feet as hard as you can.",
+   "Pick it up with a flat back."
+  ],
+  "seconds": 1.94,
+  "startFrame": 0,
+  "peakFrame": 28,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1354"
+   ],
+   "freeExerciseDb": [
+    "Overhead_Slam"
+   ]
+  }
+ },
+ {
+  "id": "battle-ropes",
+  "name": "Battle ropes",
+  "group": "cardio",
+  "equipment": "rope",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "forearms",
+   "back"
+  ],
+  "steps": [
+   "Bend your knees and hold one end of the rope in each hand.",
+   "Move your arms up and down in turn, as fast as you can.",
+   "Keep your back flat and your belly tight."
+  ],
+  "seconds": 0.56,
+  "startFrame": 0,
+  "peakFrame": 8,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0128"
+   ],
+   "freeExerciseDb": [
+    "Battling_Ropes"
+   ]
+  }
+ },
+ {
+  "id": "easy-pose",
+  "name": "Easy pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "steps": [
+   "Sit down and cross your legs.",
+   "Rest your hands on your knees and sit tall.",
+   "Relax your shoulders and breathe slowly."
+  ],
+  "seconds": 4.6,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "butterfly-stretch",
+  "name": "Butterfly stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "steps": [
+   "Sit tall and bring the soles of your feet together.",
+   "Hold your feet and let your knees sink to the sides.",
+   "Breathe and don't push with your hands."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1494"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "garland-pose",
+  "name": "Garland pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "adductors",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Stand with your feet a little wider than your hips.",
+   "Sink into a deep squat with your hands together.",
+   "Press your knees apart with your elbows and breathe."
+  ],
+  "seconds": 4.4,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "extended-side-angle",
+  "name": "Extended side angle",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "front",
+  "primaryMuscles": [
+   "quads",
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "steps": [
+   "Stand with your feet wide apart and your arms out.",
+   "Bend one knee and bring that hand down to your foot.",
+   "Stretch the other arm over your ear and breathe."
+  ],
+  "seconds": 4.3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "upward-dog",
+  "name": "Upward dog",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "lower back",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie face down with your hands next to your ribs.",
+   "Straighten your arms and lift your chest and hips.",
+   "Keep only your hands and feet on the floor and breathe."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1366"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "sphinx-pose",
+  "name": "Sphinx pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Lie face down with your forearms on the floor.",
+   "Lift your chest and keep your elbows under your shoulders.",
+   "Relax your lower back and breathe."
+  ],
+  "seconds": 4.2,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1362"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "camel-pose",
+  "name": "Camel pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "chest"
+  ],
+  "steps": [
+   "Kneel with your hips over your knees.",
+   "Push your hips forward and lean back.",
+   "Reach for your heels, open your chest and breathe."
+  ],
+  "seconds": 4.5,
+  "startFrame": 0,
+  "peakFrame": 51,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "pigeon-pose",
+  "name": "Pigeon pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Bring one bent leg in front of you and stretch the other one back.",
+   "Sit tall for a moment.",
+   "Fold forward over the front leg and breathe."
+  ],
+  "seconds": 4.7,
+  "startFrame": 0,
+  "peakFrame": 54,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "shoulder-stand",
+  "name": "Shoulder stand",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "back",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on your back and lift your legs.",
+   "Push your hips up and hold your back with your hands.",
+   "Keep your legs straight and breathe calmly."
+  ],
+  "seconds": 4.6,
+  "startFrame": 0,
+  "peakFrame": 51,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "cross-body-shoulder-stretch",
+  "name": "Cross-body shoulder stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Stand tall and bring one arm across your chest.",
+   "Pull it closer with the other hand.",
+   "Hold, then change arms."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0669"
+   ],
+   "freeExerciseDb": [
+    "Shoulder_Stretch"
+   ]
+  }
+ },
+ {
+  "id": "standing-hamstring-stretch",
+  "name": "Standing hamstring stretch",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Put one heel in front of you and point the toes up.",
+   "Push your hips back and lean forward with a straight back.",
+   "Hold and breathe, then change legs."
+  ],
+  "seconds": 4.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "single-leg-stand",
+  "name": "Single-leg stand",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "calves",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "abs"
+  ],
+  "steps": [
+   "Stand behind a chair and hold it.",
+   "Lift one foot off the floor.",
+   "Keep your balance for a few seconds, then change legs."
+  ],
+  "seconds": 3.4,
+  "startFrame": 0,
+  "peakFrame": 33,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-side-bend",
+  "name": "Seated side bend",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Sit tall with your feet flat on the floor.",
+   "Reach one arm over your head and bend to the side.",
+   "Come back up and change sides."
+  ],
+  "seconds": 3.8,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dumbbell-fly",
+  "name": "Dumbbell fly",
+  "group": "chest",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on a bench and hold the dumbbells over your chest.",
+   "Open your arms wide with a soft bend in the elbows.",
+   "Bring them back together in a wide arc."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0308"
+   ],
+   "freeExerciseDb": [
+    "Dumbbell_Flyes"
+   ]
+  }
+ },
+ {
+  "id": "dead-hang",
+  "name": "Dead hang",
+  "group": "back",
+  "equipment": "bar",
+  "level": "beginner",
+  "view": "back",
+  "primaryMuscles": [
+   "forearms",
+   "back"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Hang from the bar with straight arms.",
+   "Pull your shoulders down a little and hold.",
+   "Relax them again and keep breathing."
+  ],
+  "seconds": 3.8,
+  "startFrame": 0,
+  "peakFrame": 60,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dumbbell-snatch",
+  "name": "Dumbbell snatch",
+  "group": "cardio",
+  "equipment": "dumbbell",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "back"
+  ],
+  "steps": [
+   "Squat down and take one dumbbell between your feet.",
+   "Jump up and pull it straight up, close to your body.",
+   "Catch it over your head and stand tall."
+  ],
+  "seconds": 2.98,
+  "startFrame": 0,
+  "peakFrame": 49,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "3888"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "sled-push",
+  "name": "Sled push",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "shoulders"
+  ],
+  "steps": [
+   "Hold the poles and lean into the sled with a flat back.",
+   "Push the floor away with short, strong steps.",
+   "Keep your arms still and your hips low."
+  ],
+  "seconds": 1.04,
+  "startFrame": 0,
+  "peakFrame": 23,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": [
+    "Sled_Push"
+   ]
+  }
+ },
+ {
+  "id": "ski-machine",
+  "name": "Ski machine",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "back",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Stand tall and hold the handles over your head.",
+   "Pull them down past your hips and bend forward.",
+   "Stand up again and let your arms rise."
+  ],
+  "seconds": 1.7,
+  "startFrame": 0,
+  "peakFrame": 21,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2142"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "stair-climber",
+  "name": "Stair climber",
+  "group": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "steps": [
+   "Stand tall and hold the rails lightly.",
+   "Put your whole foot on each step.",
+   "Push through your heel and climb at a steady pace."
+  ],
+  "seconds": 1.3,
+  "startFrame": 0,
+  "peakFrame": 20,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "2311"
+   ],
+   "freeExerciseDb": [
+    "Step_Mill"
+   ]
+  }
+ },
+ {
+  "id": "step-jack",
+  "name": "Step jack",
+  "group": "cardio",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Stand with your feet together and your arms down.",
+   "Step out to one side and swing your arms up.",
+   "Step back in and change sides, without jumping."
+  ],
+  "seconds": 1.96,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "landmine-press",
+  "name": "Landmine press",
+  "group": "shoulders",
+  "equipment": "barbell",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "triceps"
+  ],
+  "steps": [
+   "Put one end of the bar in a corner and hold the other end at your shoulder.",
+   "Press it up and forward until your arms are straight.",
+   "Lower it slowly to your shoulder."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "handstand-push-up",
+  "name": "Handstand push-up",
+  "group": "shoulders",
+  "equipment": "wall",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "traps",
+   "abs"
+  ],
+  "steps": [
+   "Kick up into a handstand with your heels against a wall.",
+   "Bend your elbows and lower your head towards the floor.",
+   "Push up until your arms are straight."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0471"
+   ],
+   "freeExerciseDb": [
+    "Handstand_Push-Ups"
+   ]
+  }
+ },
+ {
+  "id": "l-sit",
+  "name": "L-sit",
+  "group": "core",
+  "equipment": "bars",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "hip flexors"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "quads"
+  ],
+  "steps": [
+   "Support yourself on two bars with straight arms.",
+   "Lift your straight legs until they are level with your hips.",
+   "Hold, then lower them slowly."
+  ],
+  "seconds": 3.3,
+  "startFrame": 0,
+  "peakFrame": 33,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "swimmers",
+  "name": "Swimmers",
+  "group": "back",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "lower back",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "back"
+  ],
+  "steps": [
+   "Lie face down and lift your chest a little.",
+   "Raise one arm and the opposite leg.",
+   "Change sides in a steady rhythm."
+  ],
+  "seconds": 1.02,
+  "startFrame": 0,
+  "peakFrame": 17,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "wall-angel",
+  "name": "Wall angel",
+  "group": "shoulders",
+  "equipment": "wall",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "shoulders",
+   "traps"
+  ],
+  "secondaryMuscles": [
+   "back"
+  ],
+  "steps": [
+   "Stand with your back, head and arms against a wall.",
+   "Slide your arms up as far as they stay on the wall.",
+   "Slide them back down slowly."
+  ],
+  "seconds": 3,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "straight-leg-raise",
+  "name": "Straight leg raise",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "hip flexors",
+   "abs"
+  ],
+  "steps": [
+   "Lie on your back with one knee bent and the other leg straight.",
+   "Lift the straight leg as high as the other knee.",
+   "Hold for a moment and lower it slowly."
+  ],
+  "seconds": 2.85,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "heel-slide",
+  "name": "Heel slide",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Lie on your back with your legs straight.",
+   "Slide one heel towards your hip and keep it on the floor.",
+   "Slide it back slowly, then change legs."
+  ],
+  "seconds": 3.1,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "clamshell",
+  "name": "Clamshell",
+  "group": "legs",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [],
+  "steps": [
+   "Lie on your side with bent knees and your feet together.",
+   "Lift the top knee and keep your feet touching.",
+   "Lower it slowly without rolling back."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "happy-baby-pose",
+  "name": "Happy baby pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "lower back"
+  ],
+  "steps": [
+   "Lie on your back and pull your knees to your chest.",
+   "Hold your feet from the outside.",
+   "Pull your knees towards the floor and breathe."
+  ],
+  "seconds": 4.4,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "plow-pose",
+  "name": "Plow pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "back",
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on your back and lift your legs.",
+   "Push your hips up and take your feet over your head to the floor.",
+   "Keep your legs straight and breathe calmly."
+  ],
+  "seconds": 4.8,
+  "startFrame": 0,
+  "peakFrame": 54,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "dancer-pose",
+  "name": "Dancer pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "hip flexors"
+  ],
+  "secondaryMuscles": [
+   "back",
+   "glutes"
+  ],
+  "steps": [
+   "Stand on one leg and hold your other foot behind you.",
+   "Lean forward and push the foot back and up.",
+   "Stretch the other arm forward and keep your balance."
+  ],
+  "seconds": 4.4,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "crow-pose",
+  "name": "Crow pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "advanced",
+  "view": "side",
+  "primaryMuscles": [
+   "abs",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "forearms"
+  ],
+  "steps": [
+   "Squat down and put your hands on the floor.",
+   "Rest your knees on your upper arms and lean forward.",
+   "Lift your feet and balance on your hands."
+  ],
+  "seconds": 4.5,
+  "startFrame": 0,
+  "peakFrame": 51,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "bow-pose",
+  "name": "Bow pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors",
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "back",
+   "quads"
+  ],
+  "steps": [
+   "Lie face down, bend your knees and hold your ankles.",
+   "Lift your chest and your thighs off the floor.",
+   "Pull gently, look ahead and breathe."
+  ],
+  "seconds": 4.3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "lizard-pose",
+  "name": "Lizard pose",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "hip flexors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Take a long lunge and put both hands inside your front foot.",
+   "Lower your back knee and then your forearms.",
+   "Let your hips sink and breathe."
+  ],
+  "seconds": 4.4,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "half-split",
+  "name": "Half split",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "steps": [
+   "Kneel on one knee with the other leg straight in front of you.",
+   "Pull your toes up and lean forward from your hips.",
+   "Hold and breathe, then change legs."
+  ],
+  "seconds": 4.3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "reverse-warrior",
+  "name": "Reverse warrior",
+  "group": "stretch",
+  "equipment": "none",
+  "level": "beginner",
+  "view": "front",
+  "primaryMuscles": [
+   "obliques",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "steps": [
+   "Start in warrior two with your front knee bent.",
+   "Rest your back hand on your back leg and reach the other arm up and over.",
+   "Keep the knee bent and breathe."
+  ],
+  "seconds": 4.3,
+  "startFrame": 0,
+  "peakFrame": 48,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-hamstring-stretch",
+  "name": "Seated hamstring stretch",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "lower back"
+  ],
+  "steps": [
+   "Sit near the front of the chair and stretch one leg out.",
+   "Pull your toes up and lean forward with a straight back.",
+   "Hold and breathe, then change legs."
+  ],
+  "seconds": 4,
+  "startFrame": 0,
+  "peakFrame": 45,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "1548"
+   ],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "seated-punch",
+  "name": "Seated punch",
+  "group": "chair",
+  "equipment": "chair",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "abs"
+  ],
+  "steps": [
+   "Sit tall with your hands up.",
+   "Punch straight ahead with one hand.",
+   "Pull it back and punch with the other."
+  ],
+  "seconds": 0.96,
+  "startFrame": 0,
+  "peakFrame": 16,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [],
+   "freeExerciseDb": []
+  }
+ },
+ {
+  "id": "smith-machine-squat",
+  "name": "Smith machine squat",
+  "group": "legs",
+  "equipment": "machine",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Stand under the bar with your feet a little in front of you.",
+   "Turn the bar free and go down until your thighs are level.",
+   "Push through your whole foot to stand up."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0770",
+    "3281"
+   ],
+   "freeExerciseDb": [
+    "Smith_Machine_Squat"
+   ]
+  }
+ },
+ {
+  "id": "barbell-lunge",
+  "name": "Barbell lunge",
+  "group": "legs",
+  "equipment": "barbell",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "steps": [
+   "Rest the bar on your upper back and stand tall.",
+   "Take a long step and lower the back knee towards the floor.",
+   "Push off the front foot and step back."
+  ],
+  "seconds": 2.8,
+  "startFrame": 0,
+  "peakFrame": 46,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0054"
+   ],
+   "freeExerciseDb": [
+    "Barbell_Lunge"
+   ]
+  }
+ },
+ {
+  "id": "incline-dumbbell-fly",
+  "name": "Incline dumbbell fly",
+  "group": "chest",
+  "equipment": "dumbbells",
+  "level": "beginner",
+  "view": "side",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "steps": [
+   "Sit back on a sloped bench and hold the dumbbells over your chest.",
+   "Open your arms wide with a soft bend in the elbows.",
+   "Bring them back together in a wide arc."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0319"
+   ],
+   "freeExerciseDb": [
+    "Incline_Dumbbell_Flyes"
+   ]
+  }
+ },
+ {
+  "id": "decline-sit-up",
+  "name": "Decline sit-up",
+  "group": "core",
+  "equipment": "bench",
+  "level": "intermediate",
+  "view": "side",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Hook your feet in and lie back on a bench that slopes down.",
+   "Sit up until your chest is near your knees.",
+   "Roll back down slowly."
+  ],
+  "seconds": 2.5,
+  "startFrame": 0,
+  "peakFrame": 44,
+  "animation": false,
+  "ids": {
+   "exerciseDb": [
+    "0282"
+   ],
+   "freeExerciseDb": []
+  }
  }
 ]

@@ -1,19 +1,24 @@
 {
   "name": "flatreps",
-  "version": "1.0.0",
-  "description": "20 free exercise animations for fitness apps as Lottie and SVG: light, recolourable, man and woman",
+  "version": "1.1.0",
+  "description": "Free exercise database for fitness apps: 240 exercises as JSON and CSV with pictures, 20 of them with Lottie, SVG and WebP animations",
   "type": "module",
   "main": "kit.js",
   "files": [
     "kit.js",
     "exercises.json",
+    "exercises.csv",
     "palette.json",
+    "pictures",
     "lottie",
     "svg",
     "stills",
+    "webp",
     "LICENSE.md"
   ],
   "keywords": [
+    "exercise-database",
+    "exercise-dataset",
     "lottie",
     "exercise",
     "exercises",
@@ -33,7 +38,7 @@
   "homepage": "https://flatreps.plainback.workers.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/flatreps/flatreps.git"
+    "url": "git+https://github.com/flatreps/exercise-animations.git"
   },
   "license": "(MIT AND CC-BY-4.0)"
 }
